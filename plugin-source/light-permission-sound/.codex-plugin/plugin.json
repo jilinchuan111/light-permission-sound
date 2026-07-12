@@ -1,0 +1,17 @@
+{
+  "name": "light-permission-sound",
+  "version": "0.1.0",
+  "description": "Plays one lightweight macOS system sound for Codex permission requests.",
+  "author": {
+    "name": "肖尧"
+  },
+  "interface": {
+    "displayName": "轻量授权提示音",
+    "shortDescription": "授权请求出现时播放一次系统提示音",
+    "longDescription": "通过匿名空触发文件通知本地轻量声音服务，在真实授权请求出现时播放一次 macOS Ping 系统音。",
+    "developerName": "肖尧",
+    "category": "Productivity",
+    "capabilities": ["Hooks", "Local Audio"],
+    "defaultPrompt": "使用轻量授权提示音提醒我处理授权请求。"
+  }
+}

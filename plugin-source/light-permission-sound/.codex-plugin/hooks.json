@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/zsh \"${PLUGIN_ROOT}/scripts/permission-request.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}
