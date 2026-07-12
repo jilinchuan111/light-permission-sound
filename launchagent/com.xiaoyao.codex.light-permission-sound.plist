@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.xiaoyao.codex.light-permission-sound</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/python3</string>
+    <string>/Users/xiaoyao/Desktop/codex 工作元/宠物授权轻量提示音_20260712/scripts/light_sound_service.py</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>/Users/xiaoyao/Desktop/codex 工作元/宠物授权轻量提示音_20260712</string>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>ThrottleInterval</key>
+  <integer>5</integer>
+  <key>StandardOutPath</key>
+  <string>/Users/xiaoyao/Desktop/codex 工作元/宠物授权轻量提示音_20260712/logs/service.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/xiaoyao/Desktop/codex 工作元/宠物授权轻量提示音_20260712/logs/service.err.log</string>
+</dict>
+</plist>
