@@ -113,7 +113,7 @@ def test_hook_creates_empty_anonymous_trigger(tmp_path):
 ```zsh
 #!/bin/zsh
 set -u
-QUEUE_DIR="${LIGHT_SOUND_QUEUE_DIR:-/Users/xiaoyao/Desktop/codex 工作元/宠物授权轻量提示音_20260712/runtime/queue}"
+QUEUE_DIR="${LIGHT_SOUND_QUEUE_DIR:-/private/tmp/com.xiaoyao.codex.light-permission-sound/queue}"
 umask 077
 /bin/mkdir -p "$QUEUE_DIR" || exit 0
 /usr/bin/mktemp "$QUEUE_DIR/permission-XXXXXXXX" >/dev/null || true

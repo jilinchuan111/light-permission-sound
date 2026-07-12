@@ -29,7 +29,7 @@ rm -rf '/Users/xiaoyao/.agents/plugins/plugins/voice-approval-alert'
 rm -rf "$OLD_ROOT"
 
 echo '3/5 正在安装轻量授权插件……'
-mkdir -p "${PLUGIN_DIR:h}" "${MARKETPLACE:h}" "$ROOT/runtime/queue" "$ROOT/logs"
+mkdir -p "${PLUGIN_DIR:h}" "${MARKETPLACE:h}" '/private/tmp/com.xiaoyao.codex.light-permission-sound/queue' "$ROOT/logs"
 rm -rf "$PLUGIN_DIR"
 /usr/bin/ditto "$ROOT/plugin-source/light-permission-sound" "$PLUGIN_DIR"
 /usr/bin/python3 - "$MARKETPLACE" <<'PY'
@@ -75,7 +75,7 @@ if ! launchctl print "$DOMAIN/$NEW_SERVICE" >/dev/null 2>&1; then
 fi
 
 echo '5/5 正在触发一次独立 Ping 试听……'
-/usr/bin/mktemp "$ROOT/runtime/queue/permission-XXXXXXXX" >/dev/null
+/usr/bin/mktemp '/private/tmp/com.xiaoyao.codex.light-permission-sound/queue/permission-XXXXXXXX' >/dev/null
 sleep 2
 project_size=$(du -sh "$ROOT" | awk '{print $1}')
 pid=$(launchctl print "$DOMAIN/$NEW_SERVICE" | awk '/pid =/ {print $3; exit}')

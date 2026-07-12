@@ -42,6 +42,13 @@ class InstallAssetTests(unittest.TestCase):
             self.assertNotIn(forbidden, combined)
         self.assertIn("/system/library/sounds/ping.aiff", combined)
 
+    def test_hook_and_service_share_sandbox_writable_tmp_queue(self):
+        service = SERVICE.read_text(encoding="utf-8")
+        hook = HOOK.read_text(encoding="utf-8")
+        queue = "/private/tmp/com.xiaoyao.codex.light-permission-sound/queue"
+        self.assertIn(queue, service)
+        self.assertIn(queue, hook)
+
 
 if __name__ == "__main__":
     unittest.main()

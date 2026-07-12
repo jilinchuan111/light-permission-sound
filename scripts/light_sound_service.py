@@ -4,8 +4,7 @@ import time
 from typing import Callable
 
 
-ROOT = Path(__file__).resolve().parents[1]
-QUEUE_DIR = ROOT / "runtime" / "queue"
+QUEUE_DIR = Path("/private/tmp/com.xiaoyao.codex.light-permission-sound/queue")
 SOUND = Path("/System/Library/Sounds/Ping.aiff")
 
 
